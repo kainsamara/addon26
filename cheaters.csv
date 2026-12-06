@@ -1,10 +1,10 @@
-# OFFGOTCHI cheaters (honeypot)  generated=2026-12-06T14:42:26Z  devices=26
+# OFFGOTCHI cheaters (honeypot)  generated=2026-12-06T15:27:29Z  devices=26
 id,name,type,level,won,lost,attempts
 4D02,Husky,4,255,2,29,1
 2E16,Huskyasd,4,255,6,21,1
 54DC,Husky,4,255,1,8,1
 B001,Husky,4,255,4,1,1
-B002,Husky,4,255,4,1,1
+B002,Husky,4,255,5,1,1
 B003,Husky,4,255,10,0,1
 B004,Husky,4,255,12,1,1
 B005,Huskyasd,4,255,13,1,1
